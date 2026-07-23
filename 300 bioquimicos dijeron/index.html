@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>300 Bioquímicos Dijeron</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- Pantalla de inicio -->
+
+<div id="inicio" class="pantalla">
+
+    <h1>🧬 300 BIOQUÍMICOS DIJERON 🧬</h1>
+
+    <p>
+        ¡Bienvenido al concurso!
+    </p>
+
+    <button onclick="iniciarJuego()">
+        COMENZAR
+    </button>
+
+</div>
+
+<!-- Juego -->
+
+<div id="juego" class="oculto">
+
+<header>
+
+<div class="titulo">
+300 BIOQUÍMICOS DIJERON
+</div>
+
+<div class="marcador">
+
+<div>
+⭐ Puntos:
+<span id="puntos">
+0
+</span>
+</div>
+
+<div class="errores">
+
+<span id="x1">❌</span>
+<span id="x2">❌</span>
+<span id="x3">❌</span>
+
+</div>
+
+</div>
+
+</header>
+
+<section class="pregunta">
+
+<h2 id="pregunta">
+
+Pregunta
+
+</h2>
+
+</section>
+
+<section class="tablero">
+
+<div class="respuesta" onclick="mostrarRespuesta(0)">
+<div class="texto" id="texto0"></div>
+<div class="valor" id="valor0"></div>
+</div>
+
+<div class="respuesta" onclick="mostrarRespuesta(1)">
+<div class="texto" id="texto1"></div>
+<div class="valor" id="valor1"></div>
+</div>
+
+<div class="respuesta" onclick="mostrarRespuesta(2)">
+<div class="texto" id="texto2"></div>
+<div class="valor" id="valor2"></div>
+</div>
+
+<div class="respuesta" onclick="mostrarRespuesta(3)">
+<div class="texto" id="texto3"></div>
+<div class="valor" id="valor3"></div>
+</div>
+
+<div class="respuesta" onclick="mostrarRespuesta(4)">
+<div class="texto" id="texto4"></div>
+<div class="valor" id="valor4"></div>
+</div>
+
+<div class="respuesta" onclick="mostrarRespuesta(5)">
+<div class="texto" id="texto5"></div>
+<div class="valor" id="valor5"></div>
+</div>
+
+</section>
+
+<section class="botones">
+
+<button onclick="error()">
+❌ Error
+</button>
+
+<button onclick="siguienteRonda()">
+➡️ Siguiente ronda
+</button>
+
+</section>
+
+</div>
+
+<!-- Pantalla final -->
+
+<div id="final" class="pantalla oculto">
+
+<h1>
+🏆 JUEGO TERMINADO 🏆
+</h1>
+
+<h2>
+
+Puntaje Final
+
+</h2>
+
+<h1 id="puntajeFinal">
+0
+</h1>
+
+<button onclick="location.reload()">
+
+Jugar otra vez
+
+</button>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
